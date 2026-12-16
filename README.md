@@ -1,9 +1,11 @@
 # Vigil Software site
 
-Two self-contained pages, no build step:
+Self-contained pages, no build step:
 
-- `index.html` — home page (company + Vigil + Vintage Reader)
+- `index.html` — home page (company + Vigil + Vintage Reader + Oak View)
 - `support.html` — support page with contact form, mailto to romac@vigil-software.com
+- `vintage-reader.html`, `vintage-reader-privacy.html` — Vintage Reader's page and privacy policy
+- `oak-view.html`, `oak-view-privacy.html` — Oak View's page and privacy policy (the app's More menu links to the policy)
 
 The logo and favicon are embedded as base64 inside the HTML, so these two
 files are the whole site — no separate `/assets` folder to keep track of.
